@@ -1,0 +1,54 @@
+# Snyk Issues output files
+snyk_issues_*.json
+snyk_issues_*.csv
+snyk_code_high_issues_*.json
+snyk_code_high_issues_*.csv
+critical_issues_*.json
+critical_issues.json
+critical_issues.csv
+open_issues.json
+open_issues.csv
+code_issues.json
+code_issues.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+
